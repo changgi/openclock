@@ -1,0 +1,14 @@
+{
+  "name": "Openclock — 정보공개 청구 기한",
+  "short_name": "Openclock",
+  "description": "정보공개 청구 대장에서 결정기한·연장·통지·지연을 가려 오늘 할 일과 보고 문장을 만듭니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ea",
+  "theme_color": "#1b3a46",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

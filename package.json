@@ -1,0 +1,16 @@
+{
+  "name": "openclock",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Openclock — 정보공개 청구 대장에서 결정기한·연장·통지·지연을 가려 오늘 할 일과 보고 문장을 만든다 (정적 페이지, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}
