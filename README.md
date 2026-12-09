@@ -87,8 +87,9 @@ python3 harness/check.py --with-e2e --with-audit   # H1~H7
 | 단위 테스트 | 23/23 통과 (기간 계산·연장·이의신청·표본 수치·내보내기) |
 | E2E (Playwright) | 40/40 통과 — KO·EN, 기준일 이동, 필터, CSV/MD, 390px |
 | 하네스 H1~H7 | 12/12 (사전 누락 0 · 비밀값 0 · CDN 0) |
-| design-17 | 100.0 A+ · 발행 게이트 4/4 (1920/390 넘침 0 · 콘솔 0) |
-| ui-craft strict | craft 100.0 A+ · core 6/6 · extended 9/9 · gate 3/3 |
+| design-17 (라이브 KO·EN) | **각 100.0 A+** · 발행 게이트 4/4 (1920/390 넘침 0 · 콘솔 0) |
+| ui-craft strict (라이브 KO·EN) | **각 craft 100.0 A+** · core 6/6 · extended 9/9 · gate 3/3 |
+| 라이브 실조작 | 18/18 통과 (점수·필터·내보내기·영문판·390px) |
 
 ## 구조
 
